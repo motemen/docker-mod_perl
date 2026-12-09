@@ -1,4 +1,4 @@
-FROM httpd:2.4.71
+FROM httpd:2.4.72
 
 ARG PERL_VERSION=5.42.0
 
